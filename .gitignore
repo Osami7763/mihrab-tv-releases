@@ -1,0 +1,6 @@
+*.jks
+*.keystore
+*.key
+*.pem
+*.env
+*.local
